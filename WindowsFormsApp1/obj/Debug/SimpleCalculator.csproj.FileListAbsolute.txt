@@ -1,0 +1,10 @@
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\obj\Debug\SimpleCalculator.csproj.AssemblyReference.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\obj\Debug\SimpleCalculator.csproj.GenerateResource.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\obj\Debug\SimpleCalculator.csproj.CoreCompileInputs.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\SimpleCalculator-master\SimpleCalculator-master\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
